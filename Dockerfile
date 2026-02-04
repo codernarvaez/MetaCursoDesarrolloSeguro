@@ -1,4 +1,4 @@
-FROM openjdk:13-alpine
+FROM eclipse-temurin:11-jdk-alpine
 
 VOLUME /tmp
 COPY target/*.jar app.jar
